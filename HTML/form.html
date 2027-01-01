@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Studenet Registration</h1>
+    <form action="request.php" method="get"> 
+        <label for="name">Name</label>
+        <input type="text" id="name" name="StuName"> <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="StuEmail"> <br><br>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="StuPassword"> <br><br>
+
+        <label for="phone">Phone</label>
+        <input type="number" id="phone" name="StuPhone"> <br><br>
+        
+        <label for="passport">Passport</label>
+        <input type="file" accept="image/*" id="passport" name="StuPassport"> <br><br>
+
+        <label for="year">Year</label>
+        <select name="StuYear" id="year">
+            <option value="">Choose Your Year</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+        </select> <br><br>
+
+        <label for="">Gender</label> <br>
+        <input type="radio" name="gender" id="male" value="Male">
+        <label for="Male">Male</label>
+
+
+        <input type="radio" name="gender" id="female" value="Female">
+        <label for="Female">Female</label>   <br><br>
+
+        <label for="">Hobby</label>
+        <input type="checkbox" name="travelling" id="travelling" value="Travelling">
+        <label for="travelling">Travelling</label>
+
+        <input type="checkbox" name="swimming" id="swimming" value="Swimming">
+        <label for="swimming">Swimming</label>
+
+        <input type="checkbox" name="singing" id="singing" value="Singing">
+        <label for="singing">Singing</label> <br><br>
+
+        <label for="address">Address</label>
+        <textarea name="StuAddress" id="address" rows="10" cols="35"></textarea> <br><br>
+        <br><br>
+
+        <input type="time" name="" id="">
+        <input type="date" name="" id="">
+        <input type="month" name="" id="">
+        <input type="color" name="" id="">
+        <input type="text" name="" id=" " required>
+        <br><br>
+        <input type="text" name="city1" id="" value="Mandalay">
+        <input type="text" name="city2" id="" value="Yangon" readonly>
+        <input type="text" name="ph" id="" placeholder="09_________">
+        <br><br>
+
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
